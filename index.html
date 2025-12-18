@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oliwia Malicka - Digital Marketing Student</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'baby-pink': '#FFB6C1',
+                        'soft-pink': '#FFC0CB',
+                        'deep-pink': '#FF69B4',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo/Brand -->
+                <a href="#" class="text-2xl font-serif font-bold text-deep-pink hover:text-baby-pink transition-colors">
+                    OM
+                </a>
+                
+                <!-- Navigation Menu -->
+                <ul class="flex gap-8 items-center">
+                    <li>
+                        <a href="#doswiadczenie" class="text-gray-700 hover:text-deep-pink font-medium transition-colors">
+                            Doświadczenie
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#o-mnie" class="text-gray-700 hover:text-deep-pink font-medium transition-colors">
+                            O mnie
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#kontakt" class="bg-baby-pink text-white px-6 py-2 rounded-full hover:bg-deep-pink transition-all shadow-sm hover:shadow-md">
+                            Kontakt
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-24 px-6 bg-gradient-to-br from-white via-pink-50 to-white">
+        <div class="max-w-5xl mx-auto text-center">
+            <h1 class="text-6xl md:text-7xl font-bold text-gray-900 mb-6 leading-tight">
+                Digital Marketing Student
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
+                Łączę kreatywność z analizą danych, by tworzyć kampanie, które angażują i konwertują. 
+                Specjalizuję się w social media i content marketingu.
+            </p>
+            
+            <!-- CTA Buttons - Option A: Soft UI Style (Pill-shaped with soft shadows) -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                <a href="#portfolio" 
+                   class="bg-baby-pink text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-deep-pink transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
+                   aria-label="Zobacz moje portfolio">
+                    Zobacz Portfolio
+                </a>
+                <a href="#kontakt" 
+                   class="bg-white text-deep-pink border-2 border-baby-pink px-8 py-4 rounded-full font-semibold text-lg hover:bg-pink-50 transition-all shadow-md hover:shadow-lg"
+                   aria-label="Skontaktuj się ze mną">
+                    Skontaktuj się
+                </a>
+            </div>
+
+            <!-- CTA Buttons - Option B: Brutalist Style (Sharp edges with thick borders) -->
+            <!-- Uncomment below to test brutalist style
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#portfolio" 
+                   class="bg-baby-pink text-white px-8 py-4 rounded-none font-bold text-lg border-4 border-deep-pink hover:bg-deep-pink transition-all uppercase tracking-wide"
+                   aria-label="Zobacz moje portfolio">
+                    Zobacz Portfolio
+                </a>
+                <a href="#kontakt" 
+                   class="bg-white text-deep-pink px-8 py-4 rounded-none font-bold text-lg border-4 border-baby-pink hover:bg-gray-100 transition-all uppercase tracking-wide"
+                   aria-label="Skontaktuj się ze mną">
+                    Skontaktuj się
+                </a>
+            </div>
+            -->
+        </div>
+    </header>
+
+    <!-- Features Grid Section -->
+    <section id="o-mnie" class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-5xl font-bold text-center text-gray-900 mb-16">
+                Co mnie wyróżnia?
+            </h2>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Feature 1: Ambitna -->
+                <article class="text-center group hover:transform hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-20 h-20 mx-auto mb-6 bg-pink-100 rounded-full flex items-center justify-center group-hover:bg-baby-pink transition-colors">
+                        <svg class="w-10 h-10 text-deep-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Ambitna</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Nie boję się wyzwań. Każdy projekt to szansa na rozwój i przekroczenie własnych granic.
+                    </p>
+                </article>
+
+                <!-- Feature 2: Kreatywna -->
+                <article class="text-center group hover:transform hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-20 h-20 mx-auto mb-6 bg-pink-100 rounded-full flex items-center justify-center group-hover:bg-baby-pink transition-colors">
+                        <svg class="w-10 h-10 text-deep-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Kreatywna</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Tworzę content, który wyróżnia się w tłumie. Od koncepcji po realizację – stawiają na oryginalność.
+                    </p>
+                </article>
+
+                <!-- Feature 3: Analityczna -->
+                <article class="text-center group hover:transform hover:-translate-y-2 transition-all duration-300">
+                    <div class="w-20 h-20 mx-auto mb-6 bg-pink-100 rounded-full flex items-center justify-center group-hover:bg-baby-pink transition-colors">
+                        <svg class="w-10 h-10 text-deep-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Analityczna</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Dane to mój kompas. Analizuję wyniki, wyciągam wnioski i optymalizuję strategie dla lepszych rezultatów.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials/Portfolio Section -->
+    <section id="portfolio" class="py-24 px-6 bg-gradient-to-br from-pink-50 via-white to-pink-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-5xl font-bold text-gray-900 mb-8">
+                Moje Portfolio
+            </h2>
+            <p class="text-xl text-gray-600 mb-12 leading-relaxed">
+                Zobacz projekty, które stworzyłam – od kampanii social media po strategie content marketingowe.
+            </p>
+            
+            <div class="bg-white rounded-2xl shadow-xl p-12 hover:shadow-2xl transition-shadow">
+                <blockquote class="text-2xl text-gray-700 italic mb-6 leading-relaxed">
+                    "Kreowanie treści, które inspirują i angażują – to moja pasja i specjalność."
+                </blockquote>
+                <footer>
+                    <p class="text-baby-pink font-semibold text-lg">- Oliwia Malicka</p>
+                </footer>
+                
+                <div class="mt-10">
+                    <a href="https://portfolio-link.com" 
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 bg-baby-pink text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-deep-pink transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5"
+                       aria-label="Przejdź do pełnego portfolio">
+                        Zobacz pełne portfolio
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="doswiadczenie" class="py-24 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-5xl font-bold text-center text-gray-900 mb-16">
+                Doświadczenie
+            </h2>
+            
+            <div class="space-y-12">
+                <!-- Experience Item -->
+                <article class="border-l-4 border-baby-pink pl-8 py-4 hover:border-deep-pink transition-colors">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Social Media Manager</h3>
+                    <p class="text-baby-pink font-semibold mb-3">2023 - Obecnie</p>
+                    <p class="text-gray-600 leading-relaxed">
+                        Tworzenie i realizacja strategii social media dla marek z różnych branż. 
+                        Zarządzanie contentem, analiza wyników i budowanie zaangażowanej społeczności.
+                    </p>
+                </article>
+
+                <article class="border-l-4 border-baby-pink pl-8 py-4 hover:border-deep-pink transition-colors">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-2">Content Creator</h3>
+                    <p class="text-baby-pink font-semibold mb-3">2022 - 2023</p>
+                    <p class="text-gray-600 leading-relaxed">
+                        Produkcja treści wizualnych i tekstowych dla platformy Instagram i TikTok. 
+                        Współpraca z brandami i realizacja kampanii influencer marketingowych.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontakt" class="py-24 px-6 bg-gradient-to-br from-baby-pink via-soft-pink to-baby-pink text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-5xl font-bold mb-8">
+                Skontaktuj się ze mną
+            </h2>
+            <p class="text-xl mb-12 leading-relaxed opacity-95">
+                Szukasz kogoś do Twojego zespołu? Masz pytania o moje projekty? 
+                Napisz do mnie – chętnie porozmawiam!
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="mailto:oliwia.malicka@example.com" 
+                   class="bg-white text-deep-pink px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl inline-flex items-center justify-center gap-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                    Email
+                </a>
+                <a href="https://linkedin.com" 
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="bg-white text-deep-pink px-8 py-4 rounded-full font-semibold text-lg hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl inline-flex items-center justify-center gap-2">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-sm">
+                © 2024 Oliwia Malicka. Wszystkie prawa zastrzeżone.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
